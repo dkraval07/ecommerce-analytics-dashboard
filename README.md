@@ -11,7 +11,7 @@ An end-to-end analytics project that turns a messy raw orders export into a clea
 ![pytest](https://img.shields.io/badge/tested%20with-pytest-0A9EDC?logo=pytest&logoColor=white)
 
 <!-- After deploying, replace the URL below with your Streamlit Cloud app link. -->
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP-NAME.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecomm-analytics-dashboard.streamlit.app/)
 
 ---
 
