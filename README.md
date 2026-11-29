@@ -204,15 +204,6 @@ Parsing the date column with `pd.to_datetime(format='mixed', dayfirst=True)` als
 
 ---
 
-## Deploy on Streamlit Community Cloud
-
-1. Push this repository to GitHub (`data/raw/raw_ecommerce_orders.csv` is tracked; `data/processed/` is git-ignored and regenerated).
-2. Go to [share.streamlit.io](https://share.streamlit.io) → **New app** and select the repository, the `main` branch and `app.py` as the main file.
-3. Under **Advanced settings**, choose **Python 3.12**.
-4. Deploy. Streamlit Cloud installs `requirements.txt` automatically; `requirements-dev.txt` is only for local development and testing.
-
----
-
 ## Tech stack
 
 | Area | Tools |
