@@ -192,15 +192,15 @@ Parsing the date column with `pd.to_datetime(format='mixed', dayfirst=True)` als
 
 | Overview & KPIs | Revenue & Trends |
 |---|---|
-| ![Overview and KPI cards](docs/screenshots/01-overview-kpis.PNG) | ![Revenue and trends tab](docs/screenshots/02-revenue-trends.png) |
+| ![Overview and KPI cards](docs/screenshots/01-overview-kpis.PNG) | ![Revenue and trends tab](docs/screenshots/02-revenue-trends.PNG) |
 
 | Product & Return Analysis | Customer RFM Segments |
 |---|---|
-| ![Product and return analysis tab](docs/screenshots/03-returns.png) | ![RFM segments tab](docs/screenshots/04-rfm-segments.png) |
+| ![Product and return analysis tab](docs/screenshots/03-returns.PNG) | ![RFM segments tab](docs/screenshots/04-rfm-segments.PNG) |
 
 | Revenue Forecast |
 |---|
-| ![Revenue forecast tab](docs/screenshots/05-forecast.png) |
+| ![Revenue forecast tab](docs/screenshots/05-forecast.PNG) |
 
 ---
 
